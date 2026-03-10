@@ -1,0 +1,12 @@
+segment,customer_count,total_orders,segment_revenue,avg_order_value,revenue_per_customer,revenue_percentage
+Loyal Customers,15,254,49834.64,196.2,3322.31,33.1
+Champions,10,216,40797.58,188.88,4079.76,27.1
+Cannot Lose Them,5,99,19172.4,193.66,3834.48,12.7
+At Risk,7,121,15148.97,125.2,2164.14,10.1
+Potential Loyalist,15,134,7910.54,59.03,527.37,5.3
+Promising,10,86,5500.83,63.96,550.08,3.7
+New Customers,10,87,4998.77,57.46,499.88,3.3
+Need Attention,10,33,4025.08,121.97,402.51,2.7
+About to Sleep,10,30,1759.2,58.64,175.92,1.2
+Hibernating,5,15,1015.92,67.73,203.18,0.7
+Lost,3,9,512.24,56.92,170.75,0.3

@@ -1,0 +1,101 @@
+customer_id,name,email,signup_date,segment,country
+1001,Customer_1001,customer1001@email.com,2023-11-24,Champions,USA
+1002,Customer_1002,customer1002@email.com,2023-01-13,Champions,Australia
+1003,Customer_1003,customer1003@email.com,2023-05-21,Champions,UK
+1004,Customer_1004,customer1004@email.com,2023-04-25,Champions,UK
+1005,Customer_1005,customer1005@email.com,2023-02-22,Champions,Australia
+1006,Customer_1006,customer1006@email.com,2023-10-07,Champions,USA
+1007,Customer_1007,customer1007@email.com,2023-10-30,Champions,Germany
+1008,Customer_1008,customer1008@email.com,2023-01-17,Champions,USA
+1009,Customer_1009,customer1009@email.com,2023-02-17,Champions,UK
+1010,Customer_1010,customer1010@email.com,2023-04-30,Champions,France
+1011,Customer_1011,customer1011@email.com,2023-11-05,Loyal Customers,USA
+1012,Customer_1012,customer1012@email.com,2023-10-15,Loyal Customers,UK
+1013,Customer_1013,customer1013@email.com,2023-11-29,Loyal Customers,Australia
+1014,Customer_1014,customer1014@email.com,2023-10-07,Loyal Customers,Germany
+1015,Customer_1015,customer1015@email.com,2023-04-23,Loyal Customers,Germany
+1016,Customer_1016,customer1016@email.com,2023-10-29,Loyal Customers,Canada
+1017,Customer_1017,customer1017@email.com,2023-01-04,Loyal Customers,UK
+1018,Customer_1018,customer1018@email.com,2023-12-24,Loyal Customers,Germany
+1019,Customer_1019,customer1019@email.com,2023-06-24,Loyal Customers,Canada
+1020,Customer_1020,customer1020@email.com,2023-03-21,Loyal Customers,UK
+1021,Customer_1021,customer1021@email.com,2023-06-22,Loyal Customers,USA
+1022,Customer_1022,customer1022@email.com,2023-02-17,Loyal Customers,Germany
+1023,Customer_1023,customer1023@email.com,2023-02-19,Loyal Customers,Canada
+1024,Customer_1024,customer1024@email.com,2023-06-26,Loyal Customers,France
+1025,Customer_1025,customer1025@email.com,2023-05-16,Loyal Customers,USA
+1026,Customer_1026,customer1026@email.com,2023-08-24,Potential Loyalist,France
+1027,Customer_1027,customer1027@email.com,2023-03-05,Potential Loyalist,Germany
+1028,Customer_1028,customer1028@email.com,2023-02-10,Potential Loyalist,France
+1029,Customer_1029,customer1029@email.com,2023-05-31,Potential Loyalist,Australia
+1030,Customer_1030,customer1030@email.com,2023-11-13,Potential Loyalist,Canada
+1031,Customer_1031,customer1031@email.com,2023-10-23,Potential Loyalist,UK
+1032,Customer_1032,customer1032@email.com,2023-12-27,Potential Loyalist,USA
+1033,Customer_1033,customer1033@email.com,2023-01-24,Potential Loyalist,Australia
+1034,Customer_1034,customer1034@email.com,2023-04-27,Potential Loyalist,Canada
+1035,Customer_1035,customer1035@email.com,2023-02-10,Potential Loyalist,UK
+1036,Customer_1036,customer1036@email.com,2023-02-21,Potential Loyalist,Germany
+1037,Customer_1037,customer1037@email.com,2023-05-23,Potential Loyalist,Germany
+1038,Customer_1038,customer1038@email.com,2023-11-22,Potential Loyalist,Canada
+1039,Customer_1039,customer1039@email.com,2023-03-25,Potential Loyalist,Canada
+1040,Customer_1040,customer1040@email.com,2023-07-01,Potential Loyalist,UK
+1041,Customer_1041,customer1041@email.com,2023-12-10,New Customers,Canada
+1042,Customer_1042,customer1042@email.com,2023-12-26,New Customers,Australia
+1043,Customer_1043,customer1043@email.com,2023-11-28,New Customers,USA
+1044,Customer_1044,customer1044@email.com,2023-11-08,New Customers,Australia
+1045,Customer_1045,customer1045@email.com,2023-03-29,New Customers,France
+1046,Customer_1046,customer1046@email.com,2023-05-06,New Customers,UK
+1047,Customer_1047,customer1047@email.com,2023-08-25,New Customers,Germany
+1048,Customer_1048,customer1048@email.com,2023-05-19,New Customers,Australia
+1049,Customer_1049,customer1049@email.com,2023-12-19,New Customers,France
+1050,Customer_1050,customer1050@email.com,2023-04-23,New Customers,Australia
+1051,Customer_1051,customer1051@email.com,2023-06-16,Promising,USA
+1052,Customer_1052,customer1052@email.com,2023-04-28,Promising,USA
+1053,Customer_1053,customer1053@email.com,2023-06-11,Promising,Germany
+1054,Customer_1054,customer1054@email.com,2023-05-18,Promising,USA
+1055,Customer_1055,customer1055@email.com,2023-04-19,Promising,France
+1056,Customer_1056,customer1056@email.com,2023-06-11,Promising,UK
+1057,Customer_1057,customer1057@email.com,2023-12-02,Promising,Germany
+1058,Customer_1058,customer1058@email.com,2023-07-22,Promising,Australia
+1059,Customer_1059,customer1059@email.com,2023-08-23,Promising,UK
+1060,Customer_1060,customer1060@email.com,2023-05-16,Promising,UK
+1061,Customer_1061,customer1061@email.com,2023-05-07,Need Attention,Australia
+1062,Customer_1062,customer1062@email.com,2023-10-15,Need Attention,France
+1063,Customer_1063,customer1063@email.com,2023-05-15,Need Attention,Australia
+1064,Customer_1064,customer1064@email.com,2023-10-27,Need Attention,Germany
+1065,Customer_1065,customer1065@email.com,2023-10-26,Need Attention,Germany
+1066,Customer_1066,customer1066@email.com,2023-07-05,Need Attention,UK
+1067,Customer_1067,customer1067@email.com,2023-03-12,Need Attention,France
+1068,Customer_1068,customer1068@email.com,2023-09-10,Need Attention,USA
+1069,Customer_1069,customer1069@email.com,2023-01-25,Need Attention,USA
+1070,Customer_1070,customer1070@email.com,2023-03-20,Need Attention,Australia
+1071,Customer_1071,customer1071@email.com,2023-03-23,About to Sleep,Australia
+1072,Customer_1072,customer1072@email.com,2023-08-05,About to Sleep,France
+1073,Customer_1073,customer1073@email.com,2023-02-02,About to Sleep,Germany
+1074,Customer_1074,customer1074@email.com,2023-07-15,About to Sleep,France
+1075,Customer_1075,customer1075@email.com,2023-08-28,About to Sleep,France
+1076,Customer_1076,customer1076@email.com,2023-05-09,About to Sleep,France
+1077,Customer_1077,customer1077@email.com,2023-01-06,About to Sleep,Australia
+1078,Customer_1078,customer1078@email.com,2023-02-28,About to Sleep,Australia
+1079,Customer_1079,customer1079@email.com,2023-10-02,About to Sleep,Canada
+1080,Customer_1080,customer1080@email.com,2023-11-25,About to Sleep,Canada
+1081,Customer_1081,customer1081@email.com,2023-02-27,At Risk,Canada
+1082,Customer_1082,customer1082@email.com,2023-08-11,At Risk,UK
+1083,Customer_1083,customer1083@email.com,2023-08-21,At Risk,USA
+1084,Customer_1084,customer1084@email.com,2023-05-15,At Risk,France
+1085,Customer_1085,customer1085@email.com,2023-04-02,At Risk,France
+1086,Customer_1086,customer1086@email.com,2023-02-24,At Risk,Australia
+1087,Customer_1087,customer1087@email.com,2023-06-02,At Risk,Australia
+1088,Customer_1088,customer1088@email.com,2023-09-17,Cannot Lose Them,France
+1089,Customer_1089,customer1089@email.com,2023-04-12,Cannot Lose Them,UK
+1090,Customer_1090,customer1090@email.com,2023-07-11,Cannot Lose Them,UK
+1091,Customer_1091,customer1091@email.com,2023-10-04,Cannot Lose Them,France
+1092,Customer_1092,customer1092@email.com,2023-01-01,Cannot Lose Them,France
+1093,Customer_1093,customer1093@email.com,2023-06-15,Hibernating,Germany
+1094,Customer_1094,customer1094@email.com,2023-01-10,Hibernating,USA
+1095,Customer_1095,customer1095@email.com,2023-07-05,Hibernating,Canada
+1096,Customer_1096,customer1096@email.com,2023-05-03,Hibernating,USA
+1097,Customer_1097,customer1097@email.com,2023-05-04,Hibernating,France
+1098,Customer_1098,customer1098@email.com,2023-02-10,Lost,USA
+1099,Customer_1099,customer1099@email.com,2023-09-06,Lost,USA
+1100,Customer_1100,customer1100@email.com,2023-09-30,Lost,UK
